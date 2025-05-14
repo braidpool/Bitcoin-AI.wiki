@@ -1,10 +1,4 @@
 
-* 1. * https://arxiv.org/pdf/2406.07003
-* 1. * https://arxiv.org/abs/2405.07530
-* 1. * https://arxiv.org/abs/2407.19487
-* 1. * https://arxiv.org/abs/2409.13122
-* 1. * https://arxiv.org/abs/2303.12570
-
 # Paper Reading and Implementation Plan
 
 I will be working on reading and implementing the following papers over a span of 2–3 weeks. I will document my progress and insights wherever needed.
