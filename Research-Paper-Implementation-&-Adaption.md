@@ -10,5 +10,5 @@ I will be working on reading and implementing the following papers over a span o
 3. [GraphCoder: Enhancing Repository-Level Code Completion via Code Context Graph-based Retrieval and Language Mode](https://arxiv.org/pdf/2406.07003)
 4. [Prompt-based Code Completion via Multi-Retrieval Augmented Generation](https://arxiv.org/abs/2405.07530)
 5. [RLCoder: Reinforcement Learning for Repository-Level Code Completion](https://arxiv.org/abs/2407.19487)
-6. [RepoGenReflex: Enhancing Repository-Level Code Completion with Verbal Reinforcement and Retrieval-Augmented Generation(https://arxiv.org/abs/2409.13122)
+6. [RepoGenReflex: Enhancing Repository-Level Code Completion with Verbal Reinforcement and Retrieval-Augmented Generation](https://arxiv.org/abs/2409.13122)
 7. [RepoCoder: Repository-Level Code Completion Through Iterative Retrieval and Generation](https://arxiv.org/abs/2303.12570)
