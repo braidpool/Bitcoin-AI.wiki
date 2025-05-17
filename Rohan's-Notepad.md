@@ -1,0 +1,1 @@
+My initial work would be researching and creating an evaluation model for the FIM and also Researching how to efficiently stop AI hallucinations
