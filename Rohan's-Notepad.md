@@ -1,7 +1,8 @@
 ## My current goal
 My initial work would be researching and creating an evaluation model for the FIM and also Researching how to efficiently stop AI hallucinations
 
-## My Research doc: https://docs.google.com/document/d/1LEzk-1YMWaU9O4_M6Jxog8uqWl43iH1s9CQ_-FQ3gSw/edit?tab=t.0#heading=h.n1php2j6f5pb
+## My Research doc
+https://docs.google.com/document/d/1LEzk-1YMWaU9O4_M6Jxog8uqWl43iH1s9CQ_-FQ3gSw/edit?tab=t.0#heading=h.n1php2j6f5pb
 
 ## Resources
 1. Syntax-Aware Fill-in-the-Middle (SAFIM): https://github.com/gonglinyuan/safim
