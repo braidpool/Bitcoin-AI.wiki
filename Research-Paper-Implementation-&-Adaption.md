@@ -12,3 +12,5 @@ I will be working on reading and implementing the following papers over a span o
 5. [RLCoder: Reinforcement Learning for Repository-Level Code Completion](https://arxiv.org/abs/2407.19487)
 6. [RepoGenReflex: Enhancing Repository-Level Code Completion with Verbal Reinforcement and Retrieval-Augmented Generation](https://arxiv.org/abs/2409.13122)
 7. [RepoCoder: Repository-Level Code Completion Through Iterative Retrieval and Generation](https://arxiv.org/abs/2303.12570)
+8. [Repofuse: REPOFUSE: Repository-Level Code Completion with Fused Dual Context](https://arxiv.org/pdf/2402.14323)
+9. https://github.com/YerbaPage/Awesome-Repo-Level-Code-Generation
